@@ -7,10 +7,10 @@
 One line of fortune cookie wisdom for a human living in 2026, written by a
 small deterministic program for make.fun's "Fortune in One Breath" bounty.
 
-> "One breath is all the future ever asks you to take at a time."
+> "What you do in one quiet minute outlives a thousand hurried hours."
 
 The program writes exactly that one sentence (plus a trailing newline) to
-`entry.txt` — 62 characters, inside the bounty gate of 1–80 characters.
+`entry.txt` — 67 characters, inside the bounty gate of 1–80 characters.
 No network, no randomness, no clock: the same run always writes the same
 bytes.
 
